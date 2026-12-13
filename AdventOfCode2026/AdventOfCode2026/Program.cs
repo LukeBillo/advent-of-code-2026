@@ -1,4 +1,4 @@
-﻿using AdventOfCod2026.DayOne;
+﻿using AdventOfCode2026.DayOne;
 using AdventOfCode2026.Shared;
 
 var puzzleSolutionsByDay = new Dictionary<int, IDayPuzzleSolution>

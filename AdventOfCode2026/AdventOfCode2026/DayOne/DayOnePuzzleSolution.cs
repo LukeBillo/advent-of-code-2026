@@ -1,6 +1,6 @@
 ﻿using AdventOfCode2026.Shared;
 
-namespace AdventOfCod2026.DayOne;
+namespace AdventOfCode2026.DayOne;
 
 public class DayOnePuzzleSolution : IDayPuzzleSolution
 {

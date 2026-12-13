@@ -4,7 +4,6 @@
     <File Path="../LICENSE" />
     <File Path="../README.md" />
   </Folder>
-  <Project Path="AdventOfCod2026.DayOne/AdventOfCod2026.DayOne.csproj" />
   <Project Path="AdventOfCode.Shared/AdventOfCode.Shared.csproj" />
   <Project Path="AdventOfCode2026/AdventOfCode2026.csproj" />
 </Solution>
