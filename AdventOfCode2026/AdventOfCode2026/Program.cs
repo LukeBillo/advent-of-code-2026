@@ -1,12 +1,14 @@
 ﻿using AdventOfCode2026.DayOne;
+using AdventOfCode2026.DayTwo;
 using AdventOfCode2026.Shared;
 
 var puzzleSolutionsByDay = new Dictionary<int, IDayPuzzleSolution>
 {
     { 1, new DayOnePuzzleSolution() },
+    { 2, new DayTwoPuzzleSolution() },
 };
 
-const int dayToRun = 1;
+const int dayToRun = 2;
 
 if (!puzzleSolutionsByDay.TryGetValue(dayToRun, out var solution))
 {

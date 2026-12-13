@@ -11,7 +11,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- Copy puzzle inputs next to the executable so they can be loaded at run time. -->
-    <None Update="inputs\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="inputs\**">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
   </ItemGroup>
 </Project>
