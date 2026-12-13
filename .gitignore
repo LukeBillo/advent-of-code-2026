@@ -56,4 +56,8 @@ CodeCoverage/
 TestResult.xml
 nunit-*.xml
 
+# JetBrains Rider
+.idea/
+
+# Ignore advent of code inputs
 **/inputs/**/*.txt
